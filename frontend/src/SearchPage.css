@@ -1,0 +1,266 @@
+
+.search-page {
+  width: 100%;
+  padding: 5px 0 30px;
+}
+
+.search-page-heading h2 {
+  margin: 0 0 7px;
+  font-size: 25px;
+  color: #202938;
+}
+
+.search-page-heading p {
+  margin: 0 0 24px;
+  color: #8993a4;
+  font-size: 14px;
+}
+
+.search-main-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #fff;
+  border: 1px solid #e6eaf0;
+  border-radius: 13px;
+  padding: 13px 16px;
+  color: #8993a4;
+}
+
+.search-main-box input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  background: transparent;
+  color: #263246;
+}
+
+.search-main-box button {
+  border: none;
+  background: none;
+  color: #1769aa;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.search-filters {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0 28px;
+}
+
+.search-filters button {
+  border: 1px solid #e5e9f0;
+  background: white;
+  color: #657084;
+  padding: 9px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.search-filters button.selected {
+  background: #1769aa;
+  color: white;
+  border-color: #1769aa;
+}
+
+.search-section {
+  margin-bottom: 35px;
+}
+
+.search-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 17px;
+}
+
+.search-section-heading h3 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0;
+  color: #263246;
+  font-size: 17px;
+}
+
+.search-section-heading span {
+  color: #929bad;
+  font-size: 13px;
+}
+
+.search-people-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 16px;
+}
+
+.search-person-card {
+  background: white;
+  border: 1px solid #edf0f4;
+  border-radius: 15px;
+  padding: 20px 15px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(30, 45, 70, 0.04);
+}
+
+.search-person-avatar {
+  width: 68px;
+  height: 68px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 0 auto 12px;
+  display: block;
+}
+
+.search-avatar-fallback {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #e8edff;
+  color: #1769aa;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.search-person-card h4 {
+  margin: 0 0 5px;
+  color: #263246;
+  font-size: 15px;
+}
+
+.search-person-card > span {
+  color: #929bad;
+  font-size: 13px;
+}
+
+.search-person-card p {
+  color: #758095;
+  font-size: 12px;
+  min-height: 34px;
+  margin: 12px 0;
+  overflow-wrap: anywhere;
+}
+
+.search-follow,
+.search-following {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  width: 100%;
+  padding: 9px;
+  border-radius: 9px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.search-follow {
+  background: #1769aa;
+  border: 1px solid #1769aa;
+  color: white;
+}
+
+.search-following {
+  background: #eef2f7;
+  border: 1px solid #e0e5ed;
+  color: #526078;
+}
+
+.search-follow:disabled,
+.search-following:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.search-post-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 17px;
+}
+
+.search-post-card {
+  background: white;
+  border: 1px solid #edf0f4;
+  border-radius: 13px;
+  overflow: hidden;
+}
+
+.search-post-image {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  display: block;
+  background: #f0f2f6;
+}
+
+.search-post-info {
+  padding: 13px;
+}
+
+.search-post-info strong {
+  display: block;
+  color: #263246;
+  font-size: 14px;
+}
+
+.search-post-info span {
+  color: #929bad;
+  font-size: 12px;
+}
+
+.search-post-info p {
+  color: #526078;
+  font-size: 13px;
+  margin: 10px 0;
+  overflow-wrap: anywhere;
+}
+
+.search-post-info small {
+  color: #e74c70;
+  font-weight: 600;
+}
+
+.search-empty,
+.search-no-results {
+  color: #929bad;
+  text-align: center;
+  padding: 25px 10px;
+  font-size: 14px;
+}
+
+.search-no-results {
+  padding: 45px 10px;
+}
+
+.search-no-results h3 {
+  color: #263246;
+  margin: 12px 0 5px;
+}
+
+.search-no-results p {
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .search-people-grid,
+  .search-post-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .search-person-card {
+    padding: 15px 10px;
+  }
+
+  .search-post-image {
+    height: 145px;
+  }
+
+  .search-filters button {
+    padding: 8px 16px;
+  }
+}

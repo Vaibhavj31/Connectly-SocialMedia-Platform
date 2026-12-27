@@ -1,0 +1,254 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.auth-page {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  font-family: Arial, sans-serif;
+  background: #fff;
+}
+
+.auth-left {
+  background: linear-gradient(145deg, #282344, #5140a5, #7564db);
+  color: white;
+  padding: 45px 55px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+}
+
+.auth-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 27px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.auth-logo {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: white;
+  color: #6552d9;
+  font-size: 24px;
+}
+
+.auth-message {
+  max-width: 480px;
+  position: relative;
+  z-index: 1;
+}
+
+.auth-message h1 {
+  font-size: clamp(35px, 4vw, 55px);
+  line-height: 1.15;
+  letter-spacing: -2px;
+  margin-bottom: 22px;
+}
+
+.auth-message p {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #ddd9f7;
+  max-width: 410px;
+}
+
+.auth-decoration {
+  height: 210px;
+  margin-top: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.decoration-circle {
+  position: absolute;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+}
+
+.circle-one {
+  width: 180px;
+  height: 180px;
+}
+
+.circle-two {
+  width: 245px;
+  height: 245px;
+}
+
+.auth-copyright {
+  color: #c9c4eb;
+  font-size: 12px;
+}
+
+.auth-right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 45px 35px;
+}
+
+.auth-form-container {
+  width: 100%;
+  max-width: 420px;
+}
+
+.auth-heading {
+  margin-bottom: 32px;
+}
+
+.auth-label {
+  color: #6857ee;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.auth-heading h2 {
+  font-size: 30px;
+  color: #24263a;
+  margin: 13px 0 10px;
+  letter-spacing: -1px;
+}
+
+.auth-heading p {
+  color: #9298a6;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.auth-input-group {
+  margin-bottom: 20px;
+}
+
+.auth-input-group label {
+  display: block;
+  margin-bottom: 9px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #424657;
+}
+
+.auth-input {
+  height: 49px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 0 14px;
+  border: 1px solid #e5e7ed;
+  border-radius: 9px;
+  color: #999eae;
+  transition: 0.2s;
+}
+
+.auth-input:focus-within {
+  border-color: #7968ed;
+  box-shadow: 0 0 0 3px rgba(104, 87, 238, 0.09);
+}
+
+.auth-input input {
+  width: 100%;
+  height: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 13px;
+  color: #292c3d;
+}
+
+.auth-input input::placeholder {
+  color: #b0b4bf;
+}
+
+.auth-submit {
+  width: 100%;
+  padding: 15px;
+  margin-top: 9px;
+  background: linear-gradient(135deg, #6857ee, #8170f3);
+  color: white;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.auth-submit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 7px 18px rgba(104, 87, 238, 0.22);
+}
+
+.auth-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.auth-switch {
+  text-align: center;
+  margin-top: 25px;
+  font-size: 12px;
+  color: #858b99;
+}
+
+.auth-switch button {
+  color: #6857ee;
+  font-weight: 700;
+  margin-left: 6px;
+  cursor: pointer;
+}
+
+.auth-divider {
+  display: flex;
+  justify-content: center;
+  margin-top: 55px;
+  color: #b2b5c0;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.auth-error,
+.auth-success {
+  padding: 12px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.auth-error {
+  background: #fff0f0;
+  color: #d43c3c;
+}
+
+.auth-success {
+  background: #edfff3;
+  color: #21834a;
+}
+
+@media (max-width: 800px) {
+  .auth-page {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-left {
+    display: none;
+  }
+
+  .auth-right {
+    min-height: 100vh;
+    padding: 30px 22px;
+  }
+}

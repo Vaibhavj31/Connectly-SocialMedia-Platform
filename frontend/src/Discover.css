@@ -1,0 +1,209 @@
+
+.discover-page {
+  width: 100%;
+  padding-bottom: 30px;
+}
+
+.discover-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.discover-heading h2 {
+  font-size: 25px;
+  color: #20251f;
+  margin-bottom: 7px;
+}
+
+.discover-heading p {
+  color: #777;
+  font-size: 14px;
+}
+
+.discover-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: #eeeaff;
+  color: #7255d9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.discover-search {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #fff;
+  border: 1px solid #e8e8e8;
+  border-radius: 12px;
+  padding: 13px 16px;
+  margin-bottom: 28px;
+  color: #888;
+}
+
+.discover-search input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+  color: #20251f;
+}
+
+.discover-results {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.discover-results h3 {
+  font-size: 17px;
+  color: #20251f;
+}
+
+.discover-results span {
+  font-size: 13px;
+  color: #888;
+}
+
+.discover-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.discover-card {
+  position: relative;
+  background: #fff;
+  border: 1px solid #ededed;
+  border-radius: 15px;
+  overflow: hidden;
+  text-align: center;
+  padding-bottom: 20px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.discover-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+}
+
+.discover-card-cover {
+  height: 90px;
+  background: linear-gradient(120deg, #7661d8, #b4a5f4);
+}
+
+.discover-avatar {
+  width: 82px;
+  height: 82px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #fff;
+  margin-top: -42px;
+  position: relative;
+}
+
+.discover-user-info {
+  padding: 10px 16px 0;
+}
+
+.discover-user-info h3 {
+  font-size: 17px;
+  color: #20251f;
+  margin-bottom: 4px;
+}
+
+.discover-user-info span {
+  font-size: 13px;
+  color: #7255d9;
+}
+
+.discover-user-info p {
+  font-size: 13px;
+  color: #777;
+  margin-top: 12px;
+  min-height: 35px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.discover-followers {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  font-size: 13px;
+  color: #777;
+  margin: 15px 0;
+}
+
+.discover-follow-button,
+.discover-following-button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  min-width: 145px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.discover-follow-button {
+  background: #7255d9;
+  color: #fff;
+}
+
+.discover-follow-button:hover {
+  background: #5e43c3;
+}
+
+.discover-following-button {
+  background: #eeeaff;
+  color: #7255d9;
+}
+
+.discover-following-button:hover {
+  background: #e2dcff;
+}
+
+.discover-follow-button:disabled,
+.discover-following-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.discover-empty,
+.discover-loading {
+  text-align: center;
+  padding: 55px 20px;
+  color: #888;
+}
+
+.discover-empty h3 {
+  color: #333;
+  margin: 12px 0 7px;
+}
+
+.discover-empty p {
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .discover-heading h2 {
+    font-size: 21px;
+  }
+
+  .discover-grid {
+    grid-template-columns: 1fr;
+  }
+}
